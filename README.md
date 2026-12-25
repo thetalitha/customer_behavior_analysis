@@ -1,4 +1,6 @@
 # Customer Shopping Behavior Analysis
+
+[Bahasa Indonesia](README_ID.md)
  
 ## Overview
  
@@ -84,7 +86,11 @@ An end-to-end analysis of 3,900 customer purchases using Python, PostgreSQL and 
 4. Open `analysis.ipynb`, set your own username, password and port, then run all cells.
 5. Run `cust_behavior_analyst.sql` in pgAdmin.
 6. Open `customer_behavior_dashboard.pbix` in Power BI Desktop. Update the data source settings if needed, then click **Refresh**.
+
+## Acknowledgements
  
+I built this as a learning project by following [Amlan Mohanty's YouTube tutorial](https://youtu.be/5PrZvPeUw60).
+
 ## Author
  
 **Nadia Talitha**
