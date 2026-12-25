@@ -87,6 +87,6 @@ An end-to-end analysis of 3,900 customer purchases using Python, PostgreSQL and 
  
 ## Author
  
-**[Your Name]**
-[LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**Nadia Talitha**
+[LinkedIn](www.linkedin.com/in/nadia-talitha-6104nt) · [GitHub](https://github.com/thetalitha)
  
