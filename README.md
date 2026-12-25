@@ -33,7 +33,7 @@ An end-to-end analysis of 3,900 customer purchases using Python, PostgreSQL and 
  
 ## Dashboard
  
-![Dashboard preview](customer_behavior_dashboard.pdf)
+![Dashboard preview](dashboard_overview.png)
  
 - **KPIs:** number of customers, average purchase amount, average review rating
 - **Charts:** customers by subscription status; revenue and customer count by category and age group
